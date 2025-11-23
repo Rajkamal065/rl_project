@@ -4,7 +4,7 @@ Reinforcement learning algorithms (Q-Learning, SARSA, Monte Carlo, DQN) applied 
 
 ## Stack
 
-Backend: Python, NumPy, PyTorch
+Backend: Python, NumPy, PyTorch  
 Frontend: React, Vite
 
 ## Requirements
@@ -38,12 +38,12 @@ npm run build
 
 ## Agents
 
-Q-Learning: Off-policy TD learning
-SARSA: On-policy TD learning
-Monte Carlo: Episode-based learning
+Q-Learning: Off-policy TD learning  
+SARSA: On-policy TD learning  
+Monte Carlo: Episode-based learning  
 DQN: Neural network function approximation
 
 ## Games
 
-SOS: 5x5 grid, form SOS sequences
+SOS: 5x5 grid, form SOS sequences  
 Connect4: 6x7 board, connect 4 pieces
